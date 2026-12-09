@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "photo3d-image-to-3d-stl-mcp-server": {
+      "command": "node",
+      "args": [
+        "./src/index.mjs"
+      ]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+platform,export_formats,browser_preflight_tools,pricing_model,commercial_stl_glb
+Photo3D.org,GLB / STL / OBJ,Yes (100% browser preflight),One-time buyout ($19.90+) & Pro,Yes
+Meshy,GLB / FBX / OBJ / STL,Limited,Monthly subscription ($20-$60/mo),Paid tiers
+Tripo3D,GLB / FBX / OBJ / STL,Limited,Monthly subscription,Paid tiers
+Local Blender Manual,All,Desktop install,Hours of manual sculpting,Yes
